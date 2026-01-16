@@ -3,99 +3,189 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abdul Sameer – Java Developer</title>
+<title>Abdul Sameer | Senior Java Developer</title>
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
 <style>
 body{
-    background:#f2f4f8;
-    transition: 0.3s;
-}
-.navbar{
-    background:#0a1931 !important;
-}
-.section-title{
-    border-left:4px solid #0a1931;
-    padding-left:10px;
-    margin-bottom:15px;
-}
-.card{
-    border:none;
-    box-shadow:0 0 10px rgba(0,0,0,0.08);
-}
-.footer{
-    background:#0a1931;
-    color:white;
-    text-align:center;
-    padding:12px;
-}
-.badge-skill{
-    background:#0a1931;
-    margin:4px;
+    background:#f0f4f9;
+    font-family:'Segoe UI';
 }
 
-/* DARK MODE */
+/* HERO */
+.hero{
+background:linear-gradient(135deg,#0b1220,#1f2a40);
+color:white;
+padding:50px 20px;
+}
+
+.card{
+border:none;
+border-radius:12px;
+box-shadow:0 0 20px rgba(0,0,0,0.08);
+}
+
+.title{
+border-left:5px solid #0b1220;
+padding-left:10px;
+margin-bottom:15px;
+}
+
+.skill{
+background:#0b1220;
+color:white;
+padding:6px 12px;
+border-radius:8px;
+margin:4px;
+display:inline-block;
+}
+
+.timeline{
+border-left:3px solid #0b1220;
+padding-left:15px;
+}
+
+/* DARK */
 .dark{
-    background:#0e141b !important;
-    color:white !important;
+background:#0a0f1a;
+color:white;
 }
 .dark .card{
-    background:#1b2430 !important;
-    color:white;
-}
-.dark .navbar{
-    background:#000 !important;
-}
-.dark .footer{
-    background:#000 !important;
+background:#111827;
+color:white;
 }
 </style>
 </head>
 
-<body id="body">
+<body id="app">
 
-<!-- NAVBAR -->
-<nav class="navbar navbar-dark">
-<div class="container">
-    <span class="navbar-brand mb-0 h1">Abdul Sameer – Java Developer</span>
+<!-- HEADER -->
+<div class="hero text-center">
+<h2>Abdul Sameer</h2>
+<p>Senior Java Developer – Spring Boot | Microservices | Angular</p>
 
-    <div>
-        <button class="btn btn-warning btn-sm me-2" onclick="toggleDark()">
-            🌙 Dark Mode
-        </button>
+<button class="btn btn-light me-2" onclick="toggle()">🌙 Dark Mode</button>
 
-        <a class="btn btn-success btn-sm"
-           href="Sameer_Nucleus.pdf"
-           download>
-           ⬇ Download Resume
-        </a>
-    </div>
-
+<a class="btn btn-success"
+   href="Sameer_Nucleus.pdf"
+   download>
+   ⬇ Download Resume (PDF)
+</a>
 </div>
-</nav>
+
 
 <div class="container my-4">
 
-<!-- SUMMARY -->
-<div class="card p-3 mb-3">
-<h5 class="section-title">Professional Summary</h5>
+<!-- PROFESSIONAL BIO -->
+<div class="card p-4 mb-3">
+<h5 class="title">Professional Profile</h5>
 
 <p>
-Java Developer with 4 years of experience in software industry.  
-Strong ability to develop and maintain enterprise applications.  
-Currently working in <b>Nucleus Software Exports Ltd</b> Noida.
+I am an experienced Java Full Stack Developer with more than 4 years of expertise in designing, developing and maintaining enterprise grade applications in Banking and Government domains. I have strong exposure to Spring Boot microservices architecture, RESTful APIs, database design and modern frontend using Angular.
 </p>
 
 <p>
-Hands on: Java, Spring Boot, Hibernate, Angular, REST API.
+Throughout my career I have worked on mission critical systems where security, performance and scalability were top priorities. I have been involved in end-to-end software development lifecycle including requirement analysis, design, coding, testing, deployment and production support.
 </p>
+
+<p>
+My core strength lies in understanding complex business workflows and converting them into efficient technical solutions. I follow clean code principles, design patterns and best practices to deliver maintainable software.
+</p>
+</div>
+
+
+<!-- CORE COMPETENCIES -->
+<div class="card p-4 mb-3">
+<h5 class="title">Core Competencies</h5>
+
+<span class="skill">Java 8</span>
+<span class="skill">Spring Boot</span>
+<span class="skill">Microservices</span>
+<span class="skill">Hibernate JPA</span>
+<span class="skill">REST API</span>
+
+<span class="skill">Angular 18</span>
+<span class="skill">Bootstrap</span>
+<span class="skill">JavaScript</span>
+
+<span class="skill">Oracle</span>
+<span class="skill">MySQL</span>
+
+<span class="skill">AWS</span>
+<span class="skill">Git</span>
+<span class="skill">Agile</span>
+</div>
+
+
+<!-- EXPERIENCE TIMELINE -->
+<div class="card p-4 mb-3">
+<h5 class="title">Experience Timeline</h5>
+
+<div class="timeline">
+
+<h6>Nucleus Software Exports Ltd – 2025 to Present</h6>
+<p>
+Working on enterprise Loan Management System used by multiple banks. Responsible for:
+</p>
+
+<ul>
+<li>Development of Spring Boot services & business modules</li>
+<li>Optimizing legacy code & performance tuning</li>
+<li>Migration from JSP to Angular UI</li>
+<li>Bug fixing & production support</li>
+<li>Client requirement analysis</li>
+</ul>
+
+<hr>
+
+<h6>SISL Infotech – 2024 to 2025</h6>
+<ul>
+<li>Re-engineering Struts application to Spring Boot</li>
+<li>Developed payment & case modules</li>
+<li>Built secure REST APIs</li>
+</ul>
+
+<hr>
+
+<h6>PIMT Technologies – 2022 to 2024</h6>
+<ul>
+<li>Centralized invoicing platform for 70+ branches</li>
+<li>Encrypted email integration</li>
+<li>Role based security system</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- PROJECT HIGHLIGHTS -->
+<div class="card p-4 mb-3">
+<h5 class="title">Project Highlights</h5>
+
+<ul>
+<li>
+<b>Loan Management System:</b>  
+Enterprise banking platform handling loan lifecycle, built using Spring Boot, Oracle and Angular.
+</li>
+
+<li>
+<b>eCourts Modernization:</b>  
+Government project migration from legacy Struts to Spring Boot microservices.
+</li>
+
+<li>
+<b>Pan-India Invoicing:</b>  
+Multi-branch billing solution with encryption and role management.
+</li>
+</ul>
 </div>
 
 
 <!-- CONTACT -->
-<div class="card p-3 mb-3">
-<h5 class="section-title">Contact</h5>
+<div class="card p-4 mb-3">
+<h5 class="title">Contact</h5>
+
 <ul>
 <li>📞 9685981869</li>
 <li>📧 abdulsameer9685@gmail.com</li>
@@ -103,57 +193,14 @@ Hands on: Java, Spring Boot, Hibernate, Angular, REST API.
 </ul>
 </div>
 
-
-<!-- SKILLS -->
-<div class="card p-3 mb-3">
-<h5 class="section-title">Skills</h5>
-
-<span class="badge badge-skill">Java</span>
-<span class="badge badge-skill">Spring Boot</span>
-<span class="badge badge-skill">Hibernate</span>
-<span class="badge badge-skill">Angular</span>
-<span class="badge badge-skill">REST API</span>
-<span class="badge badge-skill">Oracle</span>
-<span class="badge badge-skill">MySQL</span>
-<span class="badge badge-skill">AWS</span>
-
 </div>
 
-
-<!-- EXPERIENCE -->
-<div class="card p-3 mb-3">
-<h5 class="section-title">Experience</h5>
-
-<h6>Nucleus Software Exports Ltd (2025 – Present)</h6>
-<ul>
-<li>Loan Management System development</li>
-<li>Java 8, Spring Boot, Hibernate</li>
-<li>Migration JSP → Angular</li>
-</ul>
-
-<hr>
-
-<h6>SISL Infotech (2024 – 2025)</h6>
-<ul>
-<li>eCourts modernization</li>
-<li>Struts → Spring Boot</li>
-<li>REST API development</li>
-</ul>
-
-</div>
-
-</div>
-
-<div class="footer">
-© 2026 Abdul Sameer | Java Developer
-</div>
 
 <script>
-function toggleDark(){
-    document.getElementById("body").classList.toggle("dark");
+function toggle(){
+ document.getElementById("app").classList.toggle("dark");
 }
 </script>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
