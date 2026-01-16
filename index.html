@@ -1,75 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Angular Static Page</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdul Sameer – Java Developer</title>
 
-    <!-- Bootstrap CDN -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Custom CSS -->
-    <style>
-        body {
-            background-color: #f5f6fa;
-        }
+<style>
+body{
+    background:#f2f4f8;
+    transition: 0.3s;
+}
+.navbar{
+    background:#0a1931 !important;
+}
+.section-title{
+    border-left:4px solid #0a1931;
+    padding-left:10px;
+    margin-bottom:15px;
+}
+.card{
+    border:none;
+    box-shadow:0 0 10px rgba(0,0,0,0.08);
+}
+.footer{
+    background:#0a1931;
+    color:white;
+    text-align:center;
+    padding:12px;
+}
+.badge-skill{
+    background:#0a1931;
+    margin:4px;
+}
 
-        .navbar {
-            background: #2c3e50 !important;
-        }
-
-        .card-custom {
-            border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
-
-        .footer {
-            background: #2c3e50;
-            color: white;
-            padding: 10px;
-            position: fixed;
-            bottom: 0;
-            width: 100%;
-            text-align: center;
-        }
-    </style>
-
+/* DARK MODE */
+.dark{
+    background:#0e141b !important;
+    color:white !important;
+}
+.dark .card{
+    background:#1b2430 !important;
+    color:white;
+}
+.dark .navbar{
+    background:#000 !important;
+}
+.dark .footer{
+    background:#000 !important;
+}
+</style>
 </head>
 
-<body>
+<body id="body">
 
-<!-- Navbar -->
+<!-- NAVBAR -->
 <nav class="navbar navbar-dark">
-    <div class="container">
-        <a class="navbar-brand">Escrow Project</a>
+<div class="container">
+    <span class="navbar-brand mb-0 h1">Abdul Sameer – Java Developer</span>
+
+    <div>
+        <button class="btn btn-warning btn-sm me-2" onclick="toggleDark()">
+            🌙 Dark Mode
+        </button>
+
+        <a class="btn btn-success btn-sm"
+           href="Sameer_Nucleus.pdf"
+           download>
+           ⬇ Download Resume
+        </a>
     </div>
+
+</div>
 </nav>
 
-<!-- Main Container -->
-<div class="container mt-4">
+<div class="container my-4">
 
-    <div class="card card-custom p-4">
-        <h3 class="text-center">Welcome Devgems 🚀</h3>
+<!-- SUMMARY -->
+<div class="card p-3 mb-3">
+<h5 class="section-title">Professional Summary</h5>
 
-        <p class="mt-3">
-            Ye tumhara single file deployment page hai.<br>
-            Yaha tum apna pura Angular jaisa UI static me chala sakte ho.
-        </p>
+<p>
+Java Developer with 4 years of experience in software industry.  
+Strong ability to develop and maintain enterprise applications.  
+Currently working in <b>Nucleus Software Exports Ltd</b> Noida.
+</p>
 
-        <button class="btn btn-primary">
-            Click Me
-        </button>
-    </div>
+<p>
+Hands on: Java, Spring Boot, Hibernate, Angular, REST API.
+</p>
+</div>
+
+
+<!-- CONTACT -->
+<div class="card p-3 mb-3">
+<h5 class="section-title">Contact</h5>
+<ul>
+<li>📞 9685981869</li>
+<li>📧 abdulsameer9685@gmail.com</li>
+<li>📍 Noida, India</li>
+</ul>
+</div>
+
+
+<!-- SKILLS -->
+<div class="card p-3 mb-3">
+<h5 class="section-title">Skills</h5>
+
+<span class="badge badge-skill">Java</span>
+<span class="badge badge-skill">Spring Boot</span>
+<span class="badge badge-skill">Hibernate</span>
+<span class="badge badge-skill">Angular</span>
+<span class="badge badge-skill">REST API</span>
+<span class="badge badge-skill">Oracle</span>
+<span class="badge badge-skill">MySQL</span>
+<span class="badge badge-skill">AWS</span>
 
 </div>
 
-<!-- Footer -->
+
+<!-- EXPERIENCE -->
+<div class="card p-3 mb-3">
+<h5 class="section-title">Experience</h5>
+
+<h6>Nucleus Software Exports Ltd (2025 – Present)</h6>
+<ul>
+<li>Loan Management System development</li>
+<li>Java 8, Spring Boot, Hibernate</li>
+<li>Migration JSP → Angular</li>
+</ul>
+
+<hr>
+
+<h6>SISL Infotech (2024 – 2025)</h6>
+<ul>
+<li>eCourts modernization</li>
+<li>Struts → Spring Boot</li>
+<li>REST API development</li>
+</ul>
+
+</div>
+
+</div>
+
 <div class="footer">
-    © 2026 - Made by Devgems
+© 2026 Abdul Sameer | Java Developer
 </div>
 
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function toggleDark(){
+    document.getElementById("body").classList.toggle("dark");
+}
+</script>
 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
